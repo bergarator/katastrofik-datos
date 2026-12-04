@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T03:43:47Z",
+  "updated": "2026-12-04T05:09:31Z",
   "engine_version": "3.0.0",
   "metric": {
     "name": "Katastrofik",
@@ -19,7 +19,7 @@
     "anomaly_pp": -15.03,
     "modifier_points": 8.0,
     "observed_at": "2026-12-01",
-    "freshness_days": 2,
+    "freshness_days": 3,
     "note": "Los almacenes de gas europeos estan al 63.9%, 15.0 puntos por DEBAJO de lo normal para esta epoca. Sin colchon, el shock se traslada antes (suma 8.0 puntos al indice).",
     "source": {
       "name": "GIE AGSI+",
@@ -440,7 +440,7 @@
       "unit": "$/barril",
       "frequency": "daily",
       "observed_at": "2026-12-03",
-      "freshness_days": 0,
+      "freshness_days": 1,
       "baseline_value": 72.48,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 27.68,
@@ -517,7 +517,7 @@
       "unit": "EUR/MWh",
       "frequency": "daily",
       "observed_at": "2026-12-02",
-      "freshness_days": 1,
+      "freshness_days": 2,
       "baseline_value": 31.959,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 173.6,
@@ -590,7 +590,7 @@
       "unit": "$/bushel",
       "frequency": "daily",
       "observed_at": "2026-12-03",
-      "freshness_days": 0,
+      "freshness_days": 1,
       "baseline_value": 5.912,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 0.76,
@@ -667,7 +667,7 @@
       "unit": "$/bushel",
       "frequency": "daily",
       "observed_at": "2026-12-03",
-      "freshness_days": 0,
+      "freshness_days": 1,
       "baseline_value": 4.388,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 6.04,
@@ -744,7 +744,7 @@
       "unit": "cents/lb",
       "frequency": "daily",
       "observed_at": "2026-12-02",
-      "freshness_days": 1,
+      "freshness_days": 2,
       "baseline_value": 14.3,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 26.78,
@@ -821,7 +821,7 @@
       "unit": "USD por EUR",
       "frequency": "daily",
       "observed_at": "2026-12-02",
-      "freshness_days": 1,
+      "freshness_days": 2,
       "baseline_value": 1.18,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": -8.04,
@@ -887,7 +887,7 @@
       "unit": "buques/dia (media 7d)",
       "frequency": "daily",
       "observed_at": "2026-11-29",
-      "freshness_days": 4,
+      "freshness_days": 5,
       "baseline_value": 92.714,
       "baseline_observed_at": "2026-02-28",
       "change_from_baseline_pct": -98.15,
@@ -953,7 +953,7 @@
       "unit": "indice GPR",
       "frequency": "daily",
       "observed_at": "2026-12-01",
-      "freshness_days": 2,
+      "freshness_days": 3,
       "baseline_value": 144.613,
       "baseline_observed_at": "2026-02-28",
       "change_from_baseline_pct": -15.46,
@@ -1019,7 +1019,7 @@
       "unit": "puntos",
       "frequency": "daily",
       "observed_at": "2026-12-02",
-      "freshness_days": 1,
+      "freshness_days": 2,
       "baseline_value": 64.68,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": -33.72,
@@ -1790,5 +1790,17 @@
     "days_have": 108,
     "note": "En los ultimos 3 meses, la tension de fondo esta aflojando (-10.8 puntos)."
   },
-  "history_days": 1796
+  "history_days": 1796,
+  "sealed_reading": {
+    "date": "2026-12-03",
+    "published": "2026-12-03T03:43:47Z",
+    "reason": "weekday_without_new_data",
+    "check": {
+      "recalculated_index": 65.0,
+      "warnings": [
+        "gas_storage_eu: la fuente principal (GIE AGSI+) fallo y se sirvio desde cache local (hidratado 2026-12-03T03:43:41Z). Motivo: HTTPSConnectionPool(host='agsi.gie.eu', port=443): Read timed out. (read timeout=30)",
+        "Dia habil sin dato nuevo de ningun mercado (festivo o fuente retrasada): se mantiene la ultima lectura publicada."
+      ]
+    }
+  }
 }
