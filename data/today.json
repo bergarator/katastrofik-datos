@@ -1,21 +1,21 @@
 {
  "que_es": "La lectura de hoy del índice Katastrofik. De 0 a 100.",
- "fecha": "2026-12-06",
+ "fecha": "2026-12-07",
  "motor": "3.0.0",
- "indice": 64.09,
+ "indice": 65.82,
  "nivel": "alerta",
  "escala": "0-25 calma · 25-50 atención · 50-75 alerta · más de 75 crisis",
- "sin_ajuste_del_gas": 56.09,
+ "sin_ajuste_del_gas": 57.82,
  "ajuste_del_gas": 8.0,
- "reservas_gas_ue_pct": 62.54,
+ "reservas_gas_ue_pct": 61.33,
  "reservas_normales_del_mes_pct": 78.97,
  "sensores": {
   "brent": {
    "nombre": "Petroleo Brent",
-   "puntuacion": 69.88,
-   "valor": 91.63,
+   "puntuacion": 73.6,
+   "valor": 92.97,
    "unidad": "$/barril",
-   "observado": "2026-12-04"
+   "observado": "2026-12-07"
   },
   "natural_gas": {
    "nombre": "Gas natural",
@@ -26,17 +26,17 @@
   },
   "wheat": {
    "nombre": "Trigo",
-   "puntuacion": 9.61,
-   "valor": 5.575,
+   "puntuacion": 17.45,
+   "valor": 5.822,
    "unidad": "$/bushel",
-   "observado": "2026-12-04"
+   "observado": "2026-12-07"
   },
   "corn": {
    "nombre": "Maiz",
-   "puntuacion": 11.77,
-   "valor": 4.445,
+   "puntuacion": 18.14,
+   "valor": 4.617,
    "unidad": "$/bushel",
-   "observado": "2026-12-04"
+   "observado": "2026-12-07"
   },
   "sugar": {
    "nombre": "Azucar",
