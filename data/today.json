@@ -1,56 +1,56 @@
 {
  "que_es": "La lectura de hoy del índice Katastrofik. De 0 a 100.",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "motor": "3.0.0",
- "indice": 60.29,
+ "indice": 58.63,
  "nivel": "alerta",
  "escala": "0-25 calma · 25-50 atención · 50-75 alerta · más de 75 crisis",
- "sin_ajuste_del_gas": 52.29,
+ "sin_ajuste_del_gas": 50.63,
  "ajuste_del_gas": 8.0,
- "reservas_gas_ue_pct": 60.11,
+ "reservas_gas_ue_pct": 59.39,
  "reservas_normales_del_mes_pct": 78.97,
  "sensores": {
   "brent": {
    "nombre": "Petroleo Brent",
-   "puntuacion": 60.81,
-   "valor": 88.36,
+   "puntuacion": 59.67,
+   "valor": 87.95,
    "unidad": "$/barril",
-   "observado": "2026-12-09"
+   "observado": "2026-12-10"
   },
   "natural_gas": {
    "nombre": "Gas natural",
-   "puntuacion": 55.75,
-   "valor": 79.44,
+   "puntuacion": 51.86,
+   "valor": 75.954,
    "unidad": "EUR/MWh",
-   "observado": "2026-12-08"
+   "observado": "2026-12-09"
   },
   "wheat": {
    "nombre": "Trigo",
-   "puntuacion": 16.58,
-   "valor": 5.795,
+   "puntuacion": 14.13,
+   "valor": 5.718,
    "unidad": "$/bushel",
-   "observado": "2026-12-09"
+   "observado": "2026-12-10"
   },
   "corn": {
    "nombre": "Maiz",
-   "puntuacion": 14.72,
-   "valor": 4.525,
+   "puntuacion": 15.83,
+   "valor": 4.555,
    "unidad": "$/bushel",
-   "observado": "2026-12-09"
+   "observado": "2026-12-10"
   },
   "sugar": {
    "nombre": "Azucar",
-   "puntuacion": 27.82,
-   "valor": 17.58,
+   "puntuacion": 29.1,
+   "valor": 17.7,
    "unidad": "cents/lb",
-   "observado": "2026-12-08"
+   "observado": "2026-12-09"
   },
   "eur_usd": {
    "nombre": "Euro vs dolar",
-   "puntuacion": 66.22,
-   "valor": 1.085,
+   "puntuacion": 63.68,
+   "valor": 1.088,
    "unidad": "USD por EUR",
-   "observado": "2026-12-08"
+   "observado": "2026-12-09"
   },
   "hormuz": {
    "nombre": "Trafico por Ormuz",
@@ -68,10 +68,10 @@
   },
   "ovx": {
    "nombre": "Volatilidad del crudo",
-   "puntuacion": 35.82,
-   "valor": 38.65,
+   "puntuacion": 29.6,
+   "valor": 37.04,
    "unidad": "puntos",
-   "observado": "2026-12-08"
+   "observado": "2026-12-09"
   }
  }
 }
