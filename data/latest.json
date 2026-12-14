@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:09:18Z",
+  "updated": "2026-12-14T06:08:43Z",
   "engine_version": "3.0.0",
   "metric": {
     "name": "Katastrofik",
@@ -9,18 +9,18 @@
     "what_it_is_not": "No estima el ticket exacto del supermercado ni sustituye al IPC. Sirve para detectar tension antes de que aparezca del todo en el precio final.",
     "best_use": "Ayuda a anticipar decisiones de presupuesto, compras no perecederas, margenes y comunicacion antes de que el traslado al consumidor sea evidente."
   },
-  "index": 57.62,
-  "index_raw": 49.62,
+  "index": 58.36,
+  "index_raw": 50.36,
   "inventory_buffer": {
     "key": "gas_storage_eu",
     "name": "Almacenes de gas UE",
-    "full_pct": 58.85,
+    "full_pct": 57.69,
     "seasonal_mean_pct": 78.97,
-    "anomaly_pp": -20.12,
+    "anomaly_pp": -21.28,
     "modifier_points": 8.0,
-    "observed_at": "2026-12-09",
-    "freshness_days": 4,
-    "note": "Los almacenes de gas europeos estan al 58.9%, 20.1 puntos por DEBAJO de lo normal para esta epoca. Sin colchon, el shock se traslada antes (suma 8.0 puntos al indice).",
+    "observed_at": "2026-12-12",
+    "freshness_days": 2,
+    "note": "Los almacenes de gas europeos estan al 57.7%, 21.3 puntos por DEBAJO de lo normal para esta epoca. Sin colchon, el shock se traslada antes (suma 8.0 puntos al indice).",
     "source": {
       "name": "GIE AGSI+",
       "url": "https://agsi.gie.eu/api?type=eu",
@@ -53,8 +53,8 @@
     "warning_count": 0,
     "message": "Calculo completo. La lectura de hoy es publicable."
   },
-  "headline": "Varios indicadores suben. La cadena empieza a tensarse.",
-  "headline_sub": "Cuando se alinean varios bloques, la presion suele extenderse antes por la cadena.",
+  "headline": "Por Ormuz pasan muchos menos barcos de lo normal. Los precios aun no lo reflejan.",
+  "headline_sub": "Por el estrecho de Ormuz pasa una quinta parte del petroleo y el gas del mundo, y hoy lo cruzan 3 barcos al dia frente a los ~93 normales. La gasolina y la luz lo notan en semanas; el supermercado suele tardar de 6 a 12 meses o mas.",
   "product": {
     "primary_signal": {
       "key": "primary_alert",
@@ -95,9 +95,9 @@
     "primary_alert": {
       "name": "Alerta adelantada",
       "description": "Senal principal del producto. Pondera 9 pilares diarios: precios (50%), logistica maritima (20%), riesgo geopolitico (15%) y estres de mercado (15%). Los inventarios de gas ajustan el resultado final.",
-      "value": 49.62,
-      "level": "moderado",
-      "level_label": "Atencion. Algunos indicadores suben.",
+      "value": 50.36,
+      "level": "alto",
+      "level_label": "Alerta. Presion significativa en la cadena.",
       "pillar_keys": [
         "brent",
         "natural_gas",
@@ -126,9 +126,9 @@
     "explanatory_radar": {
       "name": "Radar explicativo",
       "description": "Capa secundaria del producto. Resume los 9 pilares diarios para explicar que motores estan empujando la tension del momento.",
-      "value": 49.62,
-      "level": "moderado",
-      "level_label": "Atencion. Algunos indicadores suben.",
+      "value": 50.36,
+      "level": "alto",
+      "level_label": "Alerta. Presion significativa en la cadena.",
       "pillar_keys": [
         "brent",
         "natural_gas",
@@ -157,7 +157,7 @@
     "global_pressure": {
       "name": "Presion global",
       "description": "Mide la tension internacional en energia y materias primas alimentarias.",
-      "value": 33.99,
+      "value": 30.76,
       "level": "moderado",
       "level_label": "Atencion. Algunos indicadores suben.",
       "pillar_keys": [
@@ -174,7 +174,7 @@
     "predictive_core": {
       "name": "Core de mercado",
       "description": "Lectura rapida del bloque de energia y divisa.",
-      "value": 59.01,
+      "value": 54.25,
       "level": "alto",
       "level_label": "Alerta. Presion significativa en la cadena.",
       "pillar_keys": [
@@ -189,7 +189,7 @@
     "input_pressure": {
       "name": "Presion en inputs",
       "description": "Lectura adelantada de energia y divisa.",
-      "value": 59.01,
+      "value": 54.25,
       "level": "alto",
       "level_label": "Alerta. Presion significativa en la cadena.",
       "pillar_keys": [
@@ -204,7 +204,7 @@
     "food_pressure": {
       "name": "Presion en alimentos",
       "description": "Lectura diaria del bloque de materias primas alimentarias.",
-      "value": 13.92,
+      "value": 14.5,
       "level": "bajo",
       "level_label": "Calma. Sin presion significativa.",
       "pillar_keys": [
@@ -219,7 +219,7 @@
     "supply_shock": {
       "name": "Shock de suministro",
       "description": "Bloque adelantado: trafico maritimo, riesgo geopolitico y volatilidad. Se tensa antes que los precios.",
-      "value": 60.52,
+      "value": 64.36,
       "level": "alto",
       "level_label": "Alerta. Presion significativa en la cadena.",
       "pillar_keys": [
@@ -233,29 +233,29 @@
     }
   },
   "amplifier": {
-    "delta_points": 15.63,
+    "delta_points": 19.6,
     "headline": "Hay presion extra mas alla de los precios: el transporte, el riesgo geopolitico, la volatilidad y la divisa anaden tension sobre las materias primas."
   },
   "transmission": {
     "headline": "Los costes de energia y divisa van por delante de los alimentos.",
     "implication": "La presion esta mas visible en Brent, gas o euro/dolar que en trigo, maiz y azucar. La factura de luz y el carburante lo notan en 0-1 mes; el supermercado suele tardar 6 a 12 meses (medido en 2015-2026).",
-    "input_pressure": 59.01,
-    "food_pressure": 13.92,
+    "input_pressure": 54.25,
+    "food_pressure": 14.5,
     "expected_window": "energia: 0-1 mes | supermercado: 6-12 meses o mas",
     "validation_note": "El dato oficial, para comprobarlo: los alimentos en Espana suben un 2.4% interanual segun el INE. Ese dato llega con meses de retraso; este indice intenta avisar antes."
   },
   "observations": [
     "La energia esta tensa pero los alimentos no. Este patron se ha repetido antes: en 2022 el petroleo subio primero y los alimentos tardaron meses en seguirle.",
     "El euro debil amplifica la presion. Espana paga mas por todo lo que importa.",
-    "Los almacenes de gas europeos estan al 58.9%, 20.1 puntos por DEBAJO de lo normal para esta epoca. Sin colchon, el shock se traslada antes (suma 8.0 puntos al indice)."
+    "Los almacenes de gas europeos estan al 57.7%, 21.3 puntos por DEBAJO de lo normal para esta epoca. Sin colchon, el shock se traslada antes (suma 8.0 puntos al indice)."
   ],
   "trend": {
-    "value": -7.16,
-    "label": "-7.2",
+    "value": -5.73,
+    "label": "-5.7",
     "direction": "down"
   },
-  "state_phrase": "Varios indicadores suben. La cadena empieza a tensarse.",
-  "state_sub": "Cuando se alinean varios bloques, la presion suele extenderse antes por la cadena.",
+  "state_phrase": "Por Ormuz pasan muchos menos barcos de lo normal. Los precios aun no lo reflejan.",
+  "state_sub": "Por el estrecho de Ormuz pasa una quinta parte del petroleo y el gas del mundo, y hoy lo cruzan 3 barcos al dia frente a los ~93 normales. La gasolina y la luz lo notan en semanas; el supermercado suele tardar de 6 a 12 meses o mas.",
   "playbook": {
     "household": [
       {
@@ -290,12 +290,20 @@
       "change_from_baseline_pct": -97.07
     },
     {
+      "key": "ovx",
+      "name": "Volatilidad del crudo",
+      "contribution_points": 6.17,
+      "score": 41.12,
+      "weight": 0.15,
+      "change_from_baseline_pct": -38.13
+    },
+    {
       "key": "brent",
       "name": "Petroleo Brent",
-      "contribution_points": 7.24,
-      "score": 57.92,
+      "contribution_points": 6.03,
+      "score": 48.21,
       "weight": 0.125,
-      "change_from_baseline_pct": 20.47
+      "change_from_baseline_pct": 15.65
     },
     {
       "key": "gpr",
@@ -308,50 +316,42 @@
     {
       "key": "eur_usd",
       "name": "Euro vs dolar",
-      "contribution_points": 4.92,
-      "score": 65.54,
+      "contribution_points": 5.11,
+      "score": 68.15,
       "weight": 0.075,
-      "change_from_baseline_pct": -8.05
-    },
-    {
-      "key": "ovx",
-      "name": "Volatilidad del crudo",
-      "contribution_points": 4.25,
-      "score": 28.33,
-      "weight": 0.15,
-      "change_from_baseline_pct": -43.24
+      "change_from_baseline_pct": -8.34
     },
     {
       "key": "natural_gas",
       "name": "Gas natural",
-      "contribution_points": 4.07,
-      "score": 54.3,
+      "contribution_points": 3.78,
+      "score": 50.43,
       "weight": 0.075,
-      "change_from_baseline_pct": 144.5
+      "change_from_baseline_pct": 133.63
     },
     {
       "key": "sugar",
       "name": "Azucar",
-      "contribution_points": 1.32,
-      "score": 26.44,
+      "contribution_points": 1.39,
+      "score": 27.72,
       "weight": 0.05,
-      "change_from_baseline_pct": 22.03
+      "change_from_baseline_pct": 22.87
     },
     {
       "key": "wheat",
       "name": "Trigo",
-      "contribution_points": 0.97,
-      "score": 9.69,
+      "contribution_points": 1.01,
+      "score": 10.09,
       "weight": 0.1,
-      "change_from_baseline_pct": -5.67
+      "change_from_baseline_pct": -5.45
     },
     {
       "key": "corn",
       "name": "Maiz",
-      "contribution_points": 0.84,
-      "score": 11.21,
+      "contribution_points": 0.87,
+      "score": 11.58,
       "weight": 0.075,
-      "change_from_baseline_pct": 0.97
+      "change_from_baseline_pct": 1.2
     }
   ],
   "top_contributors": [
@@ -364,12 +364,20 @@
       "change_from_baseline_pct": -97.07
     },
     {
+      "key": "ovx",
+      "name": "Volatilidad del crudo",
+      "contribution_points": 6.17,
+      "score": 41.12,
+      "weight": 0.15,
+      "change_from_baseline_pct": -38.13
+    },
+    {
       "key": "brent",
       "name": "Petroleo Brent",
-      "contribution_points": 7.24,
-      "score": 57.92,
+      "contribution_points": 6.03,
+      "score": 48.21,
       "weight": 0.125,
-      "change_from_baseline_pct": 20.47
+      "change_from_baseline_pct": 15.65
     },
     {
       "key": "gpr",
@@ -382,50 +390,42 @@
     {
       "key": "eur_usd",
       "name": "Euro vs dolar",
-      "contribution_points": 4.92,
-      "score": 65.54,
+      "contribution_points": 5.11,
+      "score": 68.15,
       "weight": 0.075,
-      "change_from_baseline_pct": -8.05
-    },
-    {
-      "key": "ovx",
-      "name": "Volatilidad del crudo",
-      "contribution_points": 4.25,
-      "score": 28.33,
-      "weight": 0.15,
-      "change_from_baseline_pct": -43.24
+      "change_from_baseline_pct": -8.34
     },
     {
       "key": "natural_gas",
       "name": "Gas natural",
-      "contribution_points": 4.07,
-      "score": 54.3,
+      "contribution_points": 3.78,
+      "score": 50.43,
       "weight": 0.075,
-      "change_from_baseline_pct": 144.5
+      "change_from_baseline_pct": 133.63
     },
     {
       "key": "sugar",
       "name": "Azucar",
-      "contribution_points": 1.32,
-      "score": 26.44,
+      "contribution_points": 1.39,
+      "score": 27.72,
       "weight": 0.05,
-      "change_from_baseline_pct": 22.03
+      "change_from_baseline_pct": 22.87
     },
     {
       "key": "wheat",
       "name": "Trigo",
-      "contribution_points": 0.97,
-      "score": 9.69,
+      "contribution_points": 1.01,
+      "score": 10.09,
       "weight": 0.1,
-      "change_from_baseline_pct": -5.67
+      "change_from_baseline_pct": -5.45
     },
     {
       "key": "corn",
       "name": "Maiz",
-      "contribution_points": 0.84,
-      "score": 11.21,
+      "contribution_points": 0.87,
+      "score": 11.58,
       "weight": 0.075,
-      "change_from_baseline_pct": 0.97
+      "change_from_baseline_pct": 1.2
     }
   ],
   "pillars": {
@@ -436,15 +436,15 @@
       "status_key": "moving",
       "status_label": "en movimiento",
       "category": "energia",
-      "current": 87.32,
+      "current": 83.82,
       "unit": "$/barril",
       "frequency": "daily",
-      "observed_at": "2026-12-11",
-      "freshness_days": 2,
+      "observed_at": "2026-12-14",
+      "freshness_days": 0,
       "baseline_value": 72.48,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": 20.47,
-      "score": 57.92,
+      "change_from_baseline_pct": 15.65,
+      "score": 48.21,
       "weight": 0.125,
       "range_5y": {
         "min": 58.92,
@@ -454,7 +454,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -463,7 +463,6 @@
       "transmission_window": "0-1 mes a carburante y transporte (medido 2015-2026)",
       "note": "Proxy diario via futuros Brent ICE. | Serie diaria desde Yahoo Finance.",
       "sparkline": [
-        104.77,
         103.6,
         94.62,
         98.29,
@@ -492,17 +491,18 @@
         90.75,
         89.7,
         90.18,
-        87.32
+        84.77,
+        83.82
       ],
       "contrato": {
-        "nombre": "Feb 27",
-        "simbolo": "BZG27.NYM",
-        "comprobado": "2026-12-11",
+        "nombre": "Mar 27",
+        "simbolo": "BZH27.NYM",
+        "comprobado": "2026-12-14",
         "salto": {
-          "desde": "2026-12-10",
-          "precio": 2.01,
-          "puntos": 5.58,
-          "indice": 0.7
+          "desde": "2026-12-11",
+          "precio": -1.73,
+          "puntos": -4.8,
+          "indice": -0.6
         }
       }
     },
@@ -513,15 +513,15 @@
       "status_key": "moving",
       "status_label": "en movimiento",
       "category": "energia",
-      "current": 78.141,
+      "current": 74.666,
       "unit": "EUR/MWh",
       "frequency": "daily",
-      "observed_at": "2026-12-10",
+      "observed_at": "2026-12-11",
       "freshness_days": 3,
       "baseline_value": 31.959,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": 144.5,
-      "score": 54.3,
+      "change_from_baseline_pct": 133.63,
+      "score": 50.43,
       "weight": 0.075,
       "range_5y": {
         "min": 22.934,
@@ -531,7 +531,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TTF%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TTF%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -540,7 +540,6 @@
       "transmission_window": "mismo mes a la factura de luz/gas; 6-12 meses a alimentos",
       "note": "Proxy diario via futuros Dutch TTF ICE. Benchmark europeo de gas natural. | Serie diaria desde Yahoo Finance.",
       "sparkline": [
-        103.944,
         94.861,
         91.602,
         88.082,
@@ -569,14 +568,15 @@
         74.51,
         79.44,
         75.954,
-        78.141
+        78.141,
+        74.666
       ],
       "contrato": {
         "nombre": "Ene 27",
         "simbolo": "TTFF27.NYM",
-        "comprobado": "2026-12-10",
+        "comprobado": "2026-12-11",
         "salto": {
-          "desde": "2026-12-09",
+          "desde": "2026-12-10",
           "precio": 0.0,
           "puntos": 0.0,
           "indice": 0.0
@@ -590,15 +590,15 @@
       "status_key": "low",
       "status_label": "sin presion",
       "category": "alimentos",
-      "current": 5.577,
+      "current": 5.59,
       "unit": "$/bushel",
       "frequency": "daily",
-      "observed_at": "2026-12-11",
-      "freshness_days": 2,
+      "observed_at": "2026-12-14",
+      "freshness_days": 0,
       "baseline_value": 5.912,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": -5.67,
-      "score": 9.69,
+      "change_from_baseline_pct": -5.45,
+      "score": 10.09,
       "weight": 0.1,
       "range_5y": {
         "min": 4.95,
@@ -608,7 +608,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -617,7 +617,6 @@
       "transmission_window": "6-12 meses al pan (pico medido: ~11 meses)",
       "note": "Proxy diario via futuros SRW de Chicago. Se convierte de cents/bushel a $/bushel. | Proxy diario via futuros SRW de Chicago.",
       "sparkline": [
-        6.035,
         6.065,
         5.997,
         5.985,
@@ -646,14 +645,15 @@
         5.532,
         5.395,
         5.41,
-        5.577
+        5.348,
+        5.59
       ],
       "contrato": {
         "nombre": "Mar 27",
         "simbolo": "ZWH27.CBT",
-        "comprobado": "2026-12-11",
+        "comprobado": "2026-12-14",
         "salto": {
-          "desde": "2026-12-10",
+          "desde": "2026-12-11",
           "precio": 0.0,
           "puntos": 0.0,
           "indice": 0.0
@@ -667,15 +667,15 @@
       "status_key": "low",
       "status_label": "sin presion",
       "category": "alimentos",
-      "current": 4.43,
+      "current": 4.44,
       "unit": "$/bushel",
       "frequency": "daily",
-      "observed_at": "2026-12-11",
-      "freshness_days": 2,
+      "observed_at": "2026-12-14",
+      "freshness_days": 0,
       "baseline_value": 4.388,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": 0.97,
-      "score": 11.21,
+      "change_from_baseline_pct": 1.2,
+      "score": 11.58,
       "weight": 0.075,
       "range_5y": {
         "min": 3.62,
@@ -685,7 +685,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -694,7 +694,6 @@
       "transmission_window": "6-12+ meses a carne y lacteos",
       "note": "Proxy diario via futuros de maiz CBOT. Se convierte de cents/bushel a $/bushel. | Proxy diario via futuros de maiz CBOT.",
       "sparkline": [
-        4.478,
         4.482,
         4.425,
         4.442,
@@ -723,14 +722,15 @@
         4.37,
         4.393,
         4.317,
-        4.43
+        4.272,
+        4.44
       ],
       "contrato": {
         "nombre": "Mar 27",
         "simbolo": "ZCH27.CBT",
-        "comprobado": "2026-12-11",
+        "comprobado": "2026-12-14",
         "salto": {
-          "desde": "2026-12-10",
+          "desde": "2026-12-11",
           "precio": 0.0,
           "puntos": 0.0,
           "indice": 0.0
@@ -744,15 +744,15 @@
       "status_key": "low",
       "status_label": "sin presion",
       "category": "alimentos",
-      "current": 17.45,
+      "current": 17.57,
       "unit": "cents/lb",
       "frequency": "daily",
-      "observed_at": "2026-12-10",
+      "observed_at": "2026-12-11",
       "freshness_days": 3,
       "baseline_value": 14.3,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": 22.03,
-      "score": 26.44,
+      "change_from_baseline_pct": 22.87,
+      "score": 27.72,
       "weight": 0.05,
       "range_5y": {
         "min": 13.31,
@@ -762,7 +762,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SB%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SB%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -771,7 +771,6 @@
       "transmission_window": "6-12 meses a procesados (senal debil)",
       "note": "Proxy diario via futuros ICE No. 11. | Proxy diario via futuros ICE No. 11.",
       "sparkline": [
-        19.47,
         19.36,
         19.06,
         18.33,
@@ -800,14 +799,15 @@
         17.62,
         17.58,
         17.7,
-        17.45
+        17.45,
+        17.57
       ],
       "contrato": {
         "nombre": "Mar 27",
         "simbolo": "SBH27.NYB",
-        "comprobado": "2026-12-10",
+        "comprobado": "2026-12-11",
         "salto": {
-          "desde": "2026-12-09",
+          "desde": "2026-12-10",
           "precio": 0.0,
           "puntos": 0.0,
           "indice": 0.0
@@ -821,15 +821,15 @@
       "status_key": "moving",
       "status_label": "en movimiento",
       "category": "divisa",
-      "current": 1.086,
+      "current": 1.082,
       "unit": "USD por EUR",
       "frequency": "daily",
-      "observed_at": "2026-12-10",
+      "observed_at": "2026-12-11",
       "freshness_days": 3,
       "baseline_value": 1.18,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": -8.05,
-      "score": 65.54,
+      "change_from_baseline_pct": -8.34,
+      "score": 68.15,
       "weight": 0.075,
       "range_5y": {
         "min": 0.956,
@@ -839,7 +839,7 @@
       },
       "source": {
         "name": "Frankfurter",
-        "url": "https://api.frankfurter.dev/v1/2019-12-11..2026-12-11?base=USD&symbols=EUR",
+        "url": "https://api.frankfurter.dev/v1/2019-12-14..2026-12-14?base=USD&symbols=EUR",
         "tier": "primary",
         "cached_at": null
       },
@@ -848,7 +848,6 @@
       "transmission_window": "inmediato (amplifica al resto, no predice por si solo)",
       "note": "Frankfurter devuelve EUR por USD con base=USD. El motor lo convierte a USD por EUR antes de puntuar. | Tipo de cambio BCE via Frankfurter. Convertido de EUR por USD a USD por EUR.",
       "sparkline": [
-        1.117,
         1.122,
         1.118,
         1.127,
@@ -877,7 +876,8 @@
         1.086,
         1.085,
         1.088,
-        1.086
+        1.086,
+        1.082
       ]
     },
     "hormuz": {
@@ -891,7 +891,7 @@
       "unit": "buques/dia (media 7d)",
       "frequency": "daily",
       "observed_at": "2026-12-06",
-      "freshness_days": 7,
+      "freshness_days": 8,
       "baseline_value": 92.714,
       "baseline_observed_at": "2026-02-28",
       "change_from_baseline_pct": -97.07,
@@ -957,7 +957,7 @@
       "unit": "indice GPR",
       "frequency": "daily",
       "observed_at": "2026-12-07",
-      "freshness_days": 6,
+      "freshness_days": 7,
       "baseline_value": 144.613,
       "baseline_observed_at": "2026-02-28",
       "change_from_baseline_pct": -9.27,
@@ -1015,19 +1015,19 @@
     "ovx": {
       "name": "Volatilidad del crudo",
       "consumer_name": "Nervios del mercado",
-      "consumer_text": "El mercado del petroleo esta tranquilo.",
-      "status_key": "low",
-      "status_label": "sin presion",
+      "consumer_text": "El mercado del petroleo se pone nervioso. Volatilidad al alza.",
+      "status_key": "moving",
+      "status_label": "en movimiento",
       "category": "mercado",
-      "current": 36.71,
+      "current": 40.02,
       "unit": "puntos",
       "frequency": "daily",
-      "observed_at": "2026-12-10",
+      "observed_at": "2026-12-11",
       "freshness_days": 3,
       "baseline_value": 64.68,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": -43.24,
-      "score": 28.33,
+      "change_from_baseline_pct": -38.13,
+      "score": 41.12,
       "weight": 0.15,
       "range_5y": {
         "min": 23.73,
@@ -1037,7 +1037,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EOVX?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EOVX?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -1046,7 +1046,6 @@
       "transmission_window": "termometro de nervios; sin plazo directo al IPC",
       "note": "CBOE Crude Oil Volatility Index via Yahoo Finance. | Serie diaria desde Yahoo Finance.",
       "sparkline": [
-        57.16,
         58.48,
         62.69,
         61.69,
@@ -1075,7 +1074,8 @@
         40.92,
         38.65,
         37.04,
-        36.71
+        36.71,
+        40.02
       ]
     }
   },
@@ -1092,7 +1092,7 @@
       "unit": "buques/dia (media 7d)",
       "frequency": "daily",
       "observed_at": "2026-12-06",
-      "freshness_days": 5,
+      "freshness_days": 8,
       "baseline_value": 92.714,
       "baseline_observed_at": "2026-02-28",
       "change_from_baseline_pct": -97.07,
@@ -1155,15 +1155,15 @@
       "status_key": "moving",
       "status_label": "en movimiento",
       "category": "divisa",
-      "current": 1.086,
+      "current": 1.082,
       "unit": "USD por EUR",
       "frequency": "daily",
-      "observed_at": "2026-12-10",
-      "freshness_days": 1,
+      "observed_at": "2026-12-11",
+      "freshness_days": 3,
       "baseline_value": 1.18,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": -8.05,
-      "score": 65.54,
+      "change_from_baseline_pct": -8.34,
+      "score": 68.15,
       "weight": 0.075,
       "range_5y": {
         "min": 0.956,
@@ -1173,7 +1173,7 @@
       },
       "source": {
         "name": "Frankfurter",
-        "url": "https://api.frankfurter.dev/v1/2019-12-11..2026-12-11?base=USD&symbols=EUR",
+        "url": "https://api.frankfurter.dev/v1/2019-12-14..2026-12-14?base=USD&symbols=EUR",
         "tier": "primary",
         "cached_at": null
       },
@@ -1182,7 +1182,6 @@
       "transmission_window": "inmediato (amplifica al resto, no predice por si solo)",
       "note": "Frankfurter devuelve EUR por USD con base=USD. El motor lo convierte a USD por EUR antes de puntuar. | Tipo de cambio BCE via Frankfurter. Convertido de EUR por USD a USD por EUR.",
       "sparkline": [
-        1.117,
         1.122,
         1.118,
         1.127,
@@ -1211,86 +1210,9 @@
         1.086,
         1.085,
         1.088,
-        1.086
+        1.086,
+        1.082
       ]
-    },
-    {
-      "key": "brent",
-      "name": "Petroleo Brent",
-      "consumer_name": "Transporte y envases",
-      "consumer_text": "El petroleo se mueve. El transporte puede empezar a encarecerse.",
-      "status_key": "moving",
-      "status_label": "en movimiento",
-      "category": "energia",
-      "current": 87.32,
-      "unit": "$/barril",
-      "frequency": "daily",
-      "observed_at": "2026-12-11",
-      "freshness_days": 0,
-      "baseline_value": 72.48,
-      "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": 20.47,
-      "score": 57.92,
-      "weight": 0.125,
-      "range_5y": {
-        "min": 58.92,
-        "max": 127.98,
-        "p10": 66.446,
-        "p90": 102.484
-      },
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
-        "tier": "primary",
-        "cached_at": null
-      },
-      "context": "Espana importa casi todo su petroleo. Impacta transporte, combustible agricola y packaging.",
-      "decision_use": "Sirve para anticipar presion rapida en transporte, combustible y envases.",
-      "transmission_window": "0-1 mes a carburante y transporte (medido 2015-2026)",
-      "note": "Proxy diario via futuros Brent ICE. | Serie diaria desde Yahoo Finance.",
-      "sparkline": [
-        104.77,
-        103.6,
-        94.62,
-        98.29,
-        98.32,
-        92.57,
-        91.49,
-        92.76,
-        95.82,
-        95.84,
-        92.44,
-        93.14,
-        91.95,
-        91.98,
-        92.57,
-        89.37,
-        91.4,
-        94.61,
-        91.2,
-        95.44,
-        95.66,
-        94.79,
-        95.33,
-        92.94,
-        91.63,
-        89.89,
-        90.75,
-        89.7,
-        90.18,
-        87.32
-      ],
-      "contrato": {
-        "nombre": "Feb 27",
-        "simbolo": "BZG27.NYM",
-        "comprobado": "2026-12-11",
-        "salto": {
-          "desde": "2026-12-10",
-          "precio": 2.01,
-          "puntos": 5.58,
-          "indice": 0.7
-        }
-      }
     },
     {
       "key": "natural_gas",
@@ -1300,15 +1222,15 @@
       "status_key": "moving",
       "status_label": "en movimiento",
       "category": "energia",
-      "current": 78.141,
+      "current": 74.666,
       "unit": "EUR/MWh",
       "frequency": "daily",
-      "observed_at": "2026-12-10",
-      "freshness_days": 1,
+      "observed_at": "2026-12-11",
+      "freshness_days": 3,
       "baseline_value": 31.959,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": 144.5,
-      "score": 54.3,
+      "change_from_baseline_pct": 133.63,
+      "score": 50.43,
       "weight": 0.075,
       "range_5y": {
         "min": 22.934,
@@ -1318,7 +1240,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TTF%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TTF%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -1327,7 +1249,6 @@
       "transmission_window": "mismo mes a la factura de luz/gas; 6-12 meses a alimentos",
       "note": "Proxy diario via futuros Dutch TTF ICE. Benchmark europeo de gas natural. | Serie diaria desde Yahoo Finance.",
       "sparkline": [
-        103.944,
         94.861,
         91.602,
         88.082,
@@ -1356,19 +1277,165 @@
         74.51,
         79.44,
         75.954,
-        78.141
+        78.141,
+        74.666
       ],
       "contrato": {
         "nombre": "Ene 27",
         "simbolo": "TTFF27.NYM",
-        "comprobado": "2026-12-10",
+        "comprobado": "2026-12-11",
         "salto": {
-          "desde": "2026-12-09",
+          "desde": "2026-12-10",
           "precio": 0.0,
           "puntos": 0.0,
           "indice": 0.0
         }
       }
+    },
+    {
+      "key": "brent",
+      "name": "Petroleo Brent",
+      "consumer_name": "Transporte y envases",
+      "consumer_text": "El petroleo se mueve. El transporte puede empezar a encarecerse.",
+      "status_key": "moving",
+      "status_label": "en movimiento",
+      "category": "energia",
+      "current": 83.82,
+      "unit": "$/barril",
+      "frequency": "daily",
+      "observed_at": "2026-12-14",
+      "freshness_days": 0,
+      "baseline_value": 72.48,
+      "baseline_observed_at": "2026-02-27",
+      "change_from_baseline_pct": 15.65,
+      "score": 48.21,
+      "weight": 0.125,
+      "range_5y": {
+        "min": 58.92,
+        "max": 127.98,
+        "p10": 66.446,
+        "p90": 102.484
+      },
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
+        "tier": "primary",
+        "cached_at": null
+      },
+      "context": "Espana importa casi todo su petroleo. Impacta transporte, combustible agricola y packaging.",
+      "decision_use": "Sirve para anticipar presion rapida en transporte, combustible y envases.",
+      "transmission_window": "0-1 mes a carburante y transporte (medido 2015-2026)",
+      "note": "Proxy diario via futuros Brent ICE. | Serie diaria desde Yahoo Finance.",
+      "sparkline": [
+        103.6,
+        94.62,
+        98.29,
+        98.32,
+        92.57,
+        91.49,
+        92.76,
+        95.82,
+        95.84,
+        92.44,
+        93.14,
+        91.95,
+        91.98,
+        92.57,
+        89.37,
+        91.4,
+        94.61,
+        91.2,
+        95.44,
+        95.66,
+        94.79,
+        95.33,
+        92.94,
+        91.63,
+        89.89,
+        90.75,
+        89.7,
+        90.18,
+        84.77,
+        83.82
+      ],
+      "contrato": {
+        "nombre": "Mar 27",
+        "simbolo": "BZH27.NYM",
+        "comprobado": "2026-12-14",
+        "salto": {
+          "desde": "2026-12-11",
+          "precio": -1.73,
+          "puntos": -4.8,
+          "indice": -0.6
+        }
+      }
+    },
+    {
+      "key": "ovx",
+      "name": "Volatilidad del crudo",
+      "consumer_name": "Nervios del mercado",
+      "consumer_text": "El mercado del petroleo se pone nervioso. Volatilidad al alza.",
+      "status_key": "moving",
+      "status_label": "en movimiento",
+      "category": "mercado",
+      "current": 40.02,
+      "unit": "puntos",
+      "frequency": "daily",
+      "observed_at": "2026-12-11",
+      "freshness_days": 3,
+      "baseline_value": 64.68,
+      "baseline_observed_at": "2026-02-27",
+      "change_from_baseline_pct": -38.13,
+      "score": 41.12,
+      "weight": 0.15,
+      "range_5y": {
+        "min": 23.73,
+        "max": 120.91,
+        "p10": 29.38,
+        "p90": 55.256
+      },
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EOVX?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
+        "tier": "primary",
+        "cached_at": null
+      },
+      "context": "El OVX mide el nerviosismo del mercado del petroleo. Cuando el precio esta tranquilo pero la volatilidad sube, el mercado esta conteniendo la respiracion.",
+      "decision_use": "Sirve para detectar tension contenida que el precio del barril todavia no ensena.",
+      "transmission_window": "termometro de nervios; sin plazo directo al IPC",
+      "note": "CBOE Crude Oil Volatility Index via Yahoo Finance. | Serie diaria desde Yahoo Finance.",
+      "sparkline": [
+        58.48,
+        62.69,
+        61.69,
+        58.81,
+        60.29,
+        58.29,
+        57.2,
+        53.1,
+        51.26,
+        51.72,
+        50.28,
+        49.59,
+        49.9,
+        49.67,
+        50.67,
+        54.12,
+        49.19,
+        49.39,
+        48.04,
+        45.86,
+        43.45,
+        43.73,
+        42.87,
+        41.76,
+        41.45,
+        40.92,
+        38.65,
+        37.04,
+        36.71,
+        40.02
+      ]
     },
     {
       "key": "gpr",
@@ -1382,7 +1449,7 @@
       "unit": "indice GPR",
       "frequency": "daily",
       "observed_at": "2026-12-07",
-      "freshness_days": 4,
+      "freshness_days": 7,
       "baseline_value": 144.613,
       "baseline_observed_at": "2026-02-28",
       "change_from_baseline_pct": -9.27,
@@ -1438,73 +1505,6 @@
       ]
     },
     {
-      "key": "ovx",
-      "name": "Volatilidad del crudo",
-      "consumer_name": "Nervios del mercado",
-      "consumer_text": "El mercado del petroleo esta tranquilo.",
-      "status_key": "low",
-      "status_label": "sin presion",
-      "category": "mercado",
-      "current": 36.71,
-      "unit": "puntos",
-      "frequency": "daily",
-      "observed_at": "2026-12-10",
-      "freshness_days": 1,
-      "baseline_value": 64.68,
-      "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": -43.24,
-      "score": 28.33,
-      "weight": 0.15,
-      "range_5y": {
-        "min": 23.73,
-        "max": 120.91,
-        "p10": 29.38,
-        "p90": 55.256
-      },
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EOVX?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
-        "tier": "primary",
-        "cached_at": null
-      },
-      "context": "El OVX mide el nerviosismo del mercado del petroleo. Cuando el precio esta tranquilo pero la volatilidad sube, el mercado esta conteniendo la respiracion.",
-      "decision_use": "Sirve para detectar tension contenida que el precio del barril todavia no ensena.",
-      "transmission_window": "termometro de nervios; sin plazo directo al IPC",
-      "note": "CBOE Crude Oil Volatility Index via Yahoo Finance. | Serie diaria desde Yahoo Finance.",
-      "sparkline": [
-        57.16,
-        58.48,
-        62.69,
-        61.69,
-        58.81,
-        60.29,
-        58.29,
-        57.2,
-        53.1,
-        51.26,
-        51.72,
-        50.28,
-        49.59,
-        49.9,
-        49.67,
-        50.67,
-        54.12,
-        49.19,
-        49.39,
-        48.04,
-        45.86,
-        43.45,
-        43.73,
-        42.87,
-        41.76,
-        41.45,
-        40.92,
-        38.65,
-        37.04,
-        36.71
-      ]
-    },
-    {
       "key": "sugar",
       "name": "Azucar",
       "consumer_name": "Refrescos, bolleria y procesados",
@@ -1512,15 +1512,15 @@
       "status_key": "low",
       "status_label": "sin presion",
       "category": "alimentos",
-      "current": 17.45,
+      "current": 17.57,
       "unit": "cents/lb",
       "frequency": "daily",
-      "observed_at": "2026-12-10",
-      "freshness_days": 1,
+      "observed_at": "2026-12-11",
+      "freshness_days": 3,
       "baseline_value": 14.3,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": 22.03,
-      "score": 26.44,
+      "change_from_baseline_pct": 22.87,
+      "score": 27.72,
       "weight": 0.05,
       "range_5y": {
         "min": 13.31,
@@ -1530,7 +1530,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SB%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SB%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -1539,7 +1539,6 @@
       "transmission_window": "6-12 meses a procesados (senal debil)",
       "note": "Proxy diario via futuros ICE No. 11. | Proxy diario via futuros ICE No. 11.",
       "sparkline": [
-        19.47,
         19.36,
         19.06,
         18.33,
@@ -1568,14 +1567,15 @@
         17.62,
         17.58,
         17.7,
-        17.45
+        17.45,
+        17.57
       ],
       "contrato": {
         "nombre": "Mar 27",
         "simbolo": "SBH27.NYB",
-        "comprobado": "2026-12-10",
+        "comprobado": "2026-12-11",
         "salto": {
-          "desde": "2026-12-09",
+          "desde": "2026-12-10",
           "precio": 0.0,
           "puntos": 0.0,
           "indice": 0.0
@@ -1590,15 +1590,15 @@
       "status_key": "low",
       "status_label": "sin presion",
       "category": "alimentos",
-      "current": 4.43,
+      "current": 4.44,
       "unit": "$/bushel",
       "frequency": "daily",
-      "observed_at": "2026-12-11",
+      "observed_at": "2026-12-14",
       "freshness_days": 0,
       "baseline_value": 4.388,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": 0.97,
-      "score": 11.21,
+      "change_from_baseline_pct": 1.2,
+      "score": 11.58,
       "weight": 0.075,
       "range_5y": {
         "min": 3.62,
@@ -1608,7 +1608,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -1617,7 +1617,6 @@
       "transmission_window": "6-12+ meses a carne y lacteos",
       "note": "Proxy diario via futuros de maiz CBOT. Se convierte de cents/bushel a $/bushel. | Proxy diario via futuros de maiz CBOT.",
       "sparkline": [
-        4.478,
         4.482,
         4.425,
         4.442,
@@ -1646,14 +1645,15 @@
         4.37,
         4.393,
         4.317,
-        4.43
+        4.272,
+        4.44
       ],
       "contrato": {
         "nombre": "Mar 27",
         "simbolo": "ZCH27.CBT",
-        "comprobado": "2026-12-11",
+        "comprobado": "2026-12-14",
         "salto": {
-          "desde": "2026-12-10",
+          "desde": "2026-12-11",
           "precio": 0.0,
           "puntos": 0.0,
           "indice": 0.0
@@ -1668,15 +1668,15 @@
       "status_key": "low",
       "status_label": "sin presion",
       "category": "alimentos",
-      "current": 5.577,
+      "current": 5.59,
       "unit": "$/bushel",
       "frequency": "daily",
-      "observed_at": "2026-12-11",
+      "observed_at": "2026-12-14",
       "freshness_days": 0,
       "baseline_value": 5.912,
       "baseline_observed_at": "2026-02-27",
-      "change_from_baseline_pct": -5.67,
-      "score": 9.69,
+      "change_from_baseline_pct": -5.45,
+      "score": 10.09,
       "weight": 0.1,
       "range_5y": {
         "min": 4.95,
@@ -1686,7 +1686,7 @@
       },
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?period1=1576022400&period2=1797033600&interval=1d&includePrePost=false&events=div,splits",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?period1=1576281600&period2=1797292800&interval=1d&includePrePost=false&events=div,splits",
         "tier": "primary",
         "cached_at": null
       },
@@ -1695,7 +1695,6 @@
       "transmission_window": "6-12 meses al pan (pico medido: ~11 meses)",
       "note": "Proxy diario via futuros SRW de Chicago. Se convierte de cents/bushel a $/bushel. | Proxy diario via futuros SRW de Chicago.",
       "sparkline": [
-        6.035,
         6.065,
         5.997,
         5.985,
@@ -1724,14 +1723,15 @@
         5.532,
         5.395,
         5.41,
-        5.577
+        5.348,
+        5.59
       ],
       "contrato": {
         "nombre": "Mar 27",
         "simbolo": "ZWH27.CBT",
-        "comprobado": "2026-12-11",
+        "comprobado": "2026-12-14",
         "salto": {
-          "desde": "2026-12-10",
+          "desde": "2026-12-11",
           "precio": 0.0,
           "puntos": 0.0,
           "indice": 0.0
@@ -1791,21 +1791,10 @@
   "direction": {
     "status": "ok",
     "state": "aflojando",
-    "delta_points": -7.23,
+    "delta_points": -6.66,
     "window_days": 90,
-    "days_have": 114,
-    "note": "En los ultimos 3 meses, la tension de fondo esta aflojando (-7.2 puntos)."
+    "days_have": 115,
+    "note": "En los ultimos 3 meses, la tension de fondo esta aflojando (-6.7 puntos)."
   },
-  "history_days": 1802,
-  "sealed_reading": {
-    "date": "2026-12-11",
-    "published": "2026-12-11T06:10:28Z",
-    "reason": "weekend",
-    "check": {
-      "recalculated_index": 58.11,
-      "warnings": [
-        "gas_storage_eu: la fuente principal (GIE AGSI+) fallo y se sirvio desde cache local (hidratado 2026-12-12T06:08:42Z). Motivo: HTTPSConnectionPool(host='agsi.gie.eu', port=443): Read timed out. (read timeout=30)"
-      ]
-    }
-  }
+  "history_days": 1803
 }
