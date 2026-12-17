@@ -1,63 +1,63 @@
 {
  "que_es": "La lectura de hoy del índice Katastrofik. De 0 a 100.",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "motor": "3.0.0",
- "indice": 57.38,
+ "indice": 56.78,
  "nivel": "alerta",
  "escala": "0-25 calma · 25-50 atención · 50-75 alerta · más de 75 crisis",
- "sin_ajuste_del_gas": 49.38,
+ "sin_ajuste_del_gas": 48.78,
  "ajuste_del_gas": 8.0,
- "reservas_gas_ue_pct": 57.46,
+ "reservas_gas_ue_pct": 56.75,
  "reservas_normales_del_mes_pct": 78.97,
  "sensores": {
   "brent": {
    "nombre": "Petroleo Brent",
-   "puntuacion": 51.82,
-   "valor": 85.12,
+   "puntuacion": 55.34,
+   "valor": 86.39,
    "unidad": "$/barril",
-   "observado": "2026-12-15"
+   "observado": "2026-12-17"
   },
   "natural_gas": {
    "nombre": "Gas natural",
-   "puntuacion": 45.67,
-   "valor": 70.394,
+   "puntuacion": 41.89,
+   "valor": 67.001,
    "unidad": "EUR/MWh",
-   "observado": "2026-12-14"
+   "observado": "2026-12-16"
   },
   "wheat": {
    "nombre": "Trigo",
-   "puntuacion": 8.35,
-   "valor": 5.535,
+   "puntuacion": 7.79,
+   "valor": 5.518,
    "unidad": "$/bushel",
-   "observado": "2026-12-15"
+   "observado": "2026-12-17"
   },
   "corn": {
    "nombre": "Maiz",
-   "puntuacion": 12.14,
-   "valor": 4.455,
+   "puntuacion": 9.92,
+   "valor": 4.395,
    "unidad": "$/bushel",
-   "observado": "2026-12-15"
+   "observado": "2026-12-17"
   },
   "sugar": {
    "nombre": "Azucar",
-   "puntuacion": 29.84,
-   "valor": 17.77,
+   "puntuacion": 27.51,
+   "valor": 17.55,
    "unidad": "cents/lb",
-   "observado": "2026-12-14"
+   "observado": "2026-12-16"
   },
   "eur_usd": {
    "nombre": "Euro vs dolar",
-   "puntuacion": 73.08,
-   "valor": 1.075,
+   "puntuacion": 76.81,
+   "valor": 1.07,
    "unidad": "USD por EUR",
-   "observado": "2026-12-14"
+   "observado": "2026-12-16"
   },
   "hormuz": {
    "nombre": "Trafico por Ormuz",
    "puntuacion": 100.0,
-   "valor": 2.714,
+   "valor": 3.714,
    "unidad": "buques/dia (media 7d)",
-   "observado": "2026-12-06"
+   "observado": "2026-12-13"
   },
   "gpr": {
    "nombre": "Riesgo geopolitico",
@@ -68,10 +68,10 @@
   },
   "ovx": {
    "nombre": "Volatilidad del crudo",
-   "puntuacion": 41.47,
-   "valor": 40.11,
+   "puntuacion": 36.83,
+   "valor": 38.91,
    "unidad": "puntos",
-   "observado": "2026-12-14"
+   "observado": "2026-12-16"
   }
  }
 }
