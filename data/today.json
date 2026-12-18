@@ -1,56 +1,56 @@
 {
  "que_es": "La lectura de hoy del índice Katastrofik. De 0 a 100.",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "motor": "3.0.0",
- "indice": 56.78,
+ "indice": 58.26,
  "nivel": "alerta",
  "escala": "0-25 calma · 25-50 atención · 50-75 alerta · más de 75 crisis",
- "sin_ajuste_del_gas": 48.78,
+ "sin_ajuste_del_gas": 50.26,
  "ajuste_del_gas": 8.0,
  "reservas_gas_ue_pct": 56.75,
  "reservas_normales_del_mes_pct": 78.97,
  "sensores": {
   "brent": {
    "nombre": "Petroleo Brent",
-   "puntuacion": 55.34,
-   "valor": 86.39,
+   "puntuacion": 58.09,
+   "valor": 87.38,
    "unidad": "$/barril",
-   "observado": "2026-12-17"
+   "observado": "2026-12-18"
   },
   "natural_gas": {
    "nombre": "Gas natural",
-   "puntuacion": 41.89,
-   "valor": 67.001,
+   "puntuacion": 45.0,
+   "valor": 69.794,
    "unidad": "EUR/MWh",
-   "observado": "2026-12-16"
+   "observado": "2026-12-17"
   },
   "wheat": {
    "nombre": "Trigo",
-   "puntuacion": 7.79,
-   "valor": 5.518,
+   "puntuacion": 7.4,
+   "valor": 5.505,
    "unidad": "$/bushel",
-   "observado": "2026-12-17"
+   "observado": "2026-12-18"
   },
   "corn": {
    "nombre": "Maiz",
-   "puntuacion": 9.92,
-   "valor": 4.395,
+   "puntuacion": 10.75,
+   "valor": 4.418,
    "unidad": "$/bushel",
-   "observado": "2026-12-17"
+   "observado": "2026-12-18"
   },
   "sugar": {
    "nombre": "Azucar",
-   "puntuacion": 27.51,
-   "valor": 17.55,
+   "puntuacion": 29.74,
+   "valor": 17.76,
    "unidad": "cents/lb",
-   "observado": "2026-12-16"
+   "observado": "2026-12-17"
   },
   "eur_usd": {
    "nombre": "Euro vs dolar",
-   "puntuacion": 76.81,
-   "valor": 1.07,
+   "puntuacion": 76.28,
+   "valor": 1.071,
    "unidad": "USD por EUR",
-   "observado": "2026-12-16"
+   "observado": "2026-12-17"
   },
   "hormuz": {
    "nombre": "Trafico por Ormuz",
@@ -68,10 +68,10 @@
   },
   "ovx": {
    "nombre": "Volatilidad del crudo",
-   "puntuacion": 36.83,
-   "valor": 38.91,
+   "puntuacion": 42.2,
+   "valor": 40.3,
    "unidad": "puntos",
-   "observado": "2026-12-16"
+   "observado": "2026-12-17"
   }
  }
 }
