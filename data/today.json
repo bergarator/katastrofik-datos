@@ -1,63 +1,63 @@
 {
  "que_es": "La lectura de hoy del índice Katastrofik. De 0 a 100.",
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "motor": "3.0.0",
- "indice": 62.84,
+ "indice": 63.37,
  "nivel": "alerta",
  "escala": "0-25 calma · 25-50 atención · 50-75 alerta · más de 75 crisis",
- "sin_ajuste_del_gas": 54.84,
+ "sin_ajuste_del_gas": 55.37,
  "ajuste_del_gas": 8.0,
- "reservas_gas_ue_pct": 55.73,
+ "reservas_gas_ue_pct": 55.24,
  "reservas_normales_del_mes_pct": 78.97,
  "sensores": {
   "brent": {
    "nombre": "Petroleo Brent",
-   "puntuacion": 60.53,
-   "valor": 88.26,
+   "puntuacion": 66.86,
+   "valor": 90.54,
    "unidad": "$/barril",
-   "observado": "2026-12-22"
+   "observado": "2026-12-23"
   },
   "natural_gas": {
    "nombre": "Gas natural",
-   "puntuacion": 43.47,
-   "valor": 68.42,
+   "puntuacion": 45.34,
+   "valor": 70.093,
    "unidad": "EUR/MWh",
-   "observado": "2026-12-21"
+   "observado": "2026-12-22"
   },
   "wheat": {
    "nombre": "Trigo",
-   "puntuacion": 9.69,
-   "valor": 5.577,
+   "puntuacion": 6.53,
+   "valor": 5.478,
    "unidad": "$/bushel",
-   "observado": "2026-12-22"
+   "observado": "2026-12-23"
   },
   "corn": {
    "nombre": "Maiz",
-   "puntuacion": 12.5,
-   "valor": 4.465,
+   "puntuacion": 11.12,
+   "valor": 4.428,
    "unidad": "$/bushel",
-   "observado": "2026-12-22"
+   "observado": "2026-12-23"
   },
   "sugar": {
    "nombre": "Azucar",
-   "puntuacion": 27.61,
-   "valor": 17.56,
+   "puntuacion": 26.13,
+   "valor": 17.42,
    "unidad": "cents/lb",
-   "observado": "2026-12-21"
+   "observado": "2026-12-22"
   },
   "eur_usd": {
    "nombre": "Euro vs dolar",
-   "puntuacion": 76.58,
-   "valor": 1.071,
+   "puntuacion": 77.85,
+   "valor": 1.069,
    "unidad": "USD por EUR",
-   "observado": "2026-12-21"
+   "observado": "2026-12-22"
   },
   "hormuz": {
    "nombre": "Trafico por Ormuz",
    "puntuacion": 100.0,
    "valor": 3.714,
    "unidad": "buques/dia (media 7d)",
-   "observado": "2026-12-13"
+   "observado": "2026-12-20"
   },
   "gpr": {
    "nombre": "Riesgo geopolitico",
