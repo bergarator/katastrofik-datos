@@ -1,7 +1,7 @@
 # Katastrofik
 
-# 63.37  ·  ALERTA
-### 23 de diciembre de 2026
+# 62.14  ·  ALERTA
+### 24 de diciembre de 2026
 
 Katastrofik es un índice diario, de 0 a 100, de la tensión mundial (energía,
 alimentos, transporte, geopolítica) que acaba llegando a los precios en España.
