@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:08:40Z",
+  "updated": "2026-12-26T06:08:37Z",
   "engine_version": "3.0.0",
   "metric": {
     "name": "Katastrofik",
@@ -19,7 +19,7 @@
     "anomaly_pp": -24.02,
     "modifier_points": 8.0,
     "observed_at": "2026-12-22",
-    "freshness_days": 3,
+    "freshness_days": 4,
     "note": "Los almacenes de gas europeos estan al 55.0%, 24.0 puntos por DEBAJO de lo normal para esta epoca. Sin colchon, el shock se traslada antes (suma 8.0 puntos al indice).",
     "source": {
       "name": "GIE AGSI+",
@@ -440,7 +440,7 @@
       "unit": "$/barril",
       "frequency": "daily",
       "observed_at": "2026-12-24",
-      "freshness_days": 1,
+      "freshness_days": 2,
       "baseline_value": 72.48,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 20.79,
@@ -517,7 +517,7 @@
       "unit": "EUR/MWh",
       "frequency": "daily",
       "observed_at": "2026-12-23",
-      "freshness_days": 2,
+      "freshness_days": 3,
       "baseline_value": 31.959,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 108.1,
@@ -594,7 +594,7 @@
       "unit": "$/bushel",
       "frequency": "daily",
       "observed_at": "2026-12-24",
-      "freshness_days": 1,
+      "freshness_days": 2,
       "baseline_value": 5.912,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": -6.47,
@@ -671,7 +671,7 @@
       "unit": "$/bushel",
       "frequency": "daily",
       "observed_at": "2026-12-24",
-      "freshness_days": 1,
+      "freshness_days": 2,
       "baseline_value": 4.388,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 1.94,
@@ -748,7 +748,7 @@
       "unit": "cents/lb",
       "frequency": "daily",
       "observed_at": "2026-12-23",
-      "freshness_days": 2,
+      "freshness_days": 3,
       "baseline_value": 14.3,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": 23.57,
@@ -825,7 +825,7 @@
       "unit": "USD por EUR",
       "frequency": "daily",
       "observed_at": "2026-12-23",
-      "freshness_days": 2,
+      "freshness_days": 3,
       "baseline_value": 1.18,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": -9.55,
@@ -891,7 +891,7 @@
       "unit": "buques/dia (media 7d)",
       "frequency": "daily",
       "observed_at": "2026-12-20",
-      "freshness_days": 5,
+      "freshness_days": 6,
       "baseline_value": 92.714,
       "baseline_observed_at": "2026-02-28",
       "change_from_baseline_pct": -95.99,
@@ -957,7 +957,7 @@
       "unit": "indice GPR",
       "frequency": "daily",
       "observed_at": "2026-12-21",
-      "freshness_days": 4,
+      "freshness_days": 5,
       "baseline_value": 144.613,
       "baseline_observed_at": "2026-02-28",
       "change_from_baseline_pct": 9.53,
@@ -1023,7 +1023,7 @@
       "unit": "puntos",
       "frequency": "daily",
       "observed_at": "2026-12-23",
-      "freshness_days": 2,
+      "freshness_days": 3,
       "baseline_value": 64.68,
       "baseline_observed_at": "2026-02-27",
       "change_from_baseline_pct": -41.19,
@@ -1800,12 +1800,10 @@
   "sealed_reading": {
     "date": "2026-12-24",
     "published": "2026-12-24T06:08:36Z",
-    "reason": "weekday_without_new_data",
+    "reason": "weekend",
     "check": {
       "recalculated_index": 62.01,
-      "warnings": [
-        "Dia habil sin dato nuevo de ningun mercado (festivo o fuente retrasada): se mantiene la ultima lectura publicada."
-      ]
+      "warnings": []
     }
   }
 }
