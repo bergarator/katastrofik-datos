@@ -16,7 +16,7 @@ Cada mañana se publica aquí la lectura del día.
 - **[`data/today.json`](data/today.json)** — la lectura de hoy. Empieza por aquí.
 - **[`data/history.json`](data/history.json)** — todas las lecturas.
 - **[`data/history_provenance.jsonl`](data/history_provenance.jsonl)** — qué es cada lectura: sellada aquí
-  en vivo (con su commit), solo en el repo privado, del motor viejo o cálculo hacia atrás.
+  en vivo (con su commit y el día en que llegó), solo en el repo privado, del motor viejo o cálculo hacia atrás.
 - `data/latest.json` — la de hoy con todo el detalle.
 - `data/ranges.json` y `data/buffer_seasonal.json` — la calibración del motor.
 - `predicciones/` — predicciones escritas antes de saber el resultado.
