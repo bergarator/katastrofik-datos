@@ -133,3 +133,5 @@
 {"fecha": "2026-12-30", "que": "ficha", "sha256": "47165fada873483560b3c398c83295d54fc8ebc86e0fac58329734698025218e"}
 {"fecha": "2026-12-31", "que": "surtidor", "sha256": "14901e9495f9480b412f503e645937b176f25447b23c9f0a04b799a5b31adeca"}
 {"fecha": "2026-12-31", "que": "ficha", "sha256": "0c5d65c94992ec864b9cabc2d02e4a7812c41be34e34a06a4ba4d36d753c12f9"}
+{"fecha": "2027-01-01", "que": "compra", "sha256": "d68f32a6a3debba13a72cf89b6d80bbd3a8a5aa2c7f87bddd0cd4465ac75f2bf"}
+{"fecha": "2027-01-01", "que": "compra", "sha256": "d3128637960ae4df7b56313668028e1e6c40b568bb4ed9f037d7b46ff64882c4"}
