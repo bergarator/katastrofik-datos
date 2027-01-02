@@ -1,7 +1,7 @@
 # Katastrofik
 
 # 60.21  ·  ALERTA
-### 1 de enero de 2027
+### 2 de enero de 2027
 
 Katastrofik es un índice diario, de 0 a 100, de la tensión mundial (energía,
 alimentos, transporte, geopolítica) que acaba llegando a los precios en España.
